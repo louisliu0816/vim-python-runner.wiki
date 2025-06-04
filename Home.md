@@ -13,7 +13,7 @@ Supports Windows (cmd.exe, PowerShell) and Unix shells (bash).
 Automatically saves unnamed buffers as temporary Python files.
 
 
-**## Usage**
+## **Usage**
 
 Just press <F5> or <F8> to run your Python script without leaving Vim.
 
